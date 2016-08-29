@@ -1,5 +1,6 @@
 # Here I will use to showcase what I learned through FreeCodeCamp Front End Development Course (Basic Algorithms)
 
+This is only a small sample of the total basic algorithm section and what the code I used to solve them.
 
 ### Where do I belong ?
 Return the lowest index at which a value (second argument) should be inserted into an array (first argument) once it has been sorted. The returned value should be a number.
