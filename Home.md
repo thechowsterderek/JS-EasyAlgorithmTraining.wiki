@@ -1,4 +1,4 @@
-# Here I will use to showcase what I learned through FreeCodeCamp Front End Development Course
+# Here I will use to showcase what I learned through FreeCodeCamp Front End Development Course (Basic Algorithms)
 
 
 ### Where do I belong ?
