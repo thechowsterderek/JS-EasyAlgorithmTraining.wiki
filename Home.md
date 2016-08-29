@@ -1,4 +1,4 @@
-# Here I will use to showcase what I learned through FreeCodeCamp Front End Development Course (Basic Algorithms)
+# This is a showcase of what I learned through FreeCodeCamp Front End Development Course (Basic Algorithms)
 
 This is only a small sample of the total basic algorithm section and what the code I used to solve them.
 
