@@ -14,6 +14,10 @@ Return the lowest index at which a value (second argument) should be inserted in
        } return i;
     }
 
+Test String
+
+([5, 3, 20, 3], 5) // returns 2
+
 
 ### Destroyer
 
@@ -28,7 +32,9 @@ You will be provided with an initial array (the first argument in the destroyer 
       });
     }
 
+Test String
 
+([1, 2, 3, 1, 2, 3], 2, 3) // returns [1,1]
 
 ### Caesar Ciphering
 
