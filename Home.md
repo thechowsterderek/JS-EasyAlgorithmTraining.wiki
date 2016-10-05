@@ -14,6 +14,14 @@ Return the lowest index at which a value (second argument) should be inserted in
        } return i;
     }
 
+**Review by Me**
+
+Difficulty: 0.5/5 *
+
+My thoughts
+
+Pretty basic alg practice, I sorted the array first before looping through it. Find the index where the integer belongs
+
 Test String
 
 ([5, 3, 20, 3], 5) // returns 2
@@ -31,6 +39,14 @@ You will be provided with an initial array (the first argument in the destroyer 
         return !args.includes(val);
       });
     }
+
+**Review by Me**
+
+Difficulty: 1/5 *
+
+My thoughts
+I used the filter function to find out which values are in the args and in the array and remove it
+
 
 Test String
 
@@ -52,6 +68,14 @@ One of the simplest and most widely known ciphers, return a string shifted 13 pl
             }
         });
     }
+
+**Review by Me**
+
+Difficulty: 1.5/5 *
+
+My thoughts
+Coding the basic translations weren't that hard. I used the replace method with a function as a perameter to replace each letter where they belong after the translation.
+
 
 Some Test ciphers
 
